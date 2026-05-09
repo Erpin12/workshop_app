@@ -1,0 +1,131 @@
+// lib/models/workshop_data.dart
+import 'workshop_model.dart';
+
+class WorkshopData {
+  static List<Workshop> workshops = [
+    Workshop(
+      id: '1',
+      title: 'Flutter dari Nol ke Pro',
+      description:
+          'Pelajari Flutter dari dasar hingga membuat aplikasi mobile yang lengkap. Cocok untuk pemula yang ingin berkarir sebagai mobile developer.',
+      instructor: 'Budi Santoso',
+      category: 'Mobile Dev',
+      date: DateTime.now().add(const Duration(days: 5)),
+      time: '09:00 - 17:00 WIB',
+      location: 'Jakarta Selatan',
+      maxParticipants: 30,
+      registeredParticipants: 22,
+      price: 750000,
+      status: WorkshopStatus.upcoming,
+      imageEmoji: '📱',
+    ),
+    Workshop(
+      id: '2',
+      title: 'UI/UX Design dengan Figma',
+      description:
+          'Workshop intensif belajar desain UI/UX menggunakan Figma. Dari wireframe hingga prototype interaktif untuk aplikasi modern.',
+      instructor: 'Sari Dewi',
+      category: 'Design',
+      date: DateTime.now().add(const Duration(days: 2)),
+      time: '10:00 - 16:00 WIB',
+      location: 'Online (Zoom)',
+      maxParticipants: 50,
+      registeredParticipants: 47,
+      price: 500000,
+      status: WorkshopStatus.upcoming,
+      imageEmoji: '🎨',
+    ),
+    Workshop(
+      id: '3',
+      title: 'Python Data Science',
+      description:
+          'Kuasai analisis data menggunakan Python, Pandas, dan visualisasi data dengan Matplotlib. Ideal untuk yang ingin masuk ke dunia data.',
+      instructor: 'Ahmad Rizki',
+      category: 'Data Science',
+      date: DateTime.now().subtract(const Duration(days: 1)),
+      time: '08:00 - 16:00 WIB',
+      location: 'Bandung',
+      maxParticipants: 25,
+      registeredParticipants: 25,
+      price: 600000,
+      status: WorkshopStatus.ongoing,
+      imageEmoji: '📊',
+    ),
+    Workshop(
+      id: '4',
+      title: 'Digital Marketing Masterclass',
+      description:
+          'Strategi marketing digital terkini: SEO, Google Ads, Social Media Marketing, dan Content Strategy untuk bisnis modern.',
+      instructor: 'Rina Kusuma',
+      category: 'Marketing',
+      date: DateTime.now().add(const Duration(days: 10)),
+      time: '13:00 - 18:00 WIB',
+      location: 'Surabaya',
+      maxParticipants: 40,
+      registeredParticipants: 15,
+      price: 450000,
+      status: WorkshopStatus.upcoming,
+      imageEmoji: '📣',
+    ),
+    Workshop(
+      id: '5',
+      title: 'Photography & Editing Pro',
+      description:
+          'Teknik fotografi profesional dan editing menggunakan Lightroom & Photoshop. Dari komposisi hingga retouching tingkat lanjut.',
+      instructor: 'Deni Pratama',
+      category: 'Fotografi',
+      date: DateTime.now().subtract(const Duration(days: 7)),
+      time: '09:00 - 15:00 WIB',
+      location: 'Yogyakarta',
+      maxParticipants: 20,
+      registeredParticipants: 20,
+      price: 350000,
+      status: WorkshopStatus.completed,
+      imageEmoji: '📷',
+    ),
+  ];
+
+  static List<Participant> participants = [
+    Participant(
+      id: 'p1',
+      name: 'Andi Wijaya',
+      email: 'andi@email.com',
+      phone: '081234567890',
+      workshopId: '1',
+      registrationDate: DateTime.now().subtract(const Duration(days: 3)),
+    ),
+    Participant(
+      id: 'p2',
+      name: 'Citra Lestari',
+      email: 'citra@email.com',
+      phone: '082345678901',
+      workshopId: '1',
+      registrationDate: DateTime.now().subtract(const Duration(days: 2)),
+    ),
+    Participant(
+      id: 'p3',
+      name: 'Doni Setiawan',
+      email: 'doni@email.com',
+      phone: '083456789012',
+      workshopId: '2',
+      registrationDate: DateTime.now().subtract(const Duration(days: 5)),
+    ),
+    Participant(
+      id: 'p4',
+      name: 'Ella Mahendra',
+      email: 'ella@email.com',
+      phone: '084567890123',
+      workshopId: '3',
+      registrationDate: DateTime.now().subtract(const Duration(days: 10)),
+      attended: true,
+    ),
+    Participant(
+      id: 'p5',
+      name: 'Fajar Nugroho',
+      email: 'fajar@email.com',
+      phone: '085678901234',
+      workshopId: '1',
+      registrationDate: DateTime.now().subtract(const Duration(days: 1)),
+    ),
+  ];
+}
